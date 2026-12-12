@@ -1,0 +1,16 @@
+test_id,category,description,status,details
+TC01,Duplicate Keys,No duplicate customer_id in customers.csv,PASS,Duplicate count = 0
+TC02,Duplicate Keys,No duplicate merchant_id in merchants.csv,PASS,Duplicate count = 0
+TC03,Duplicate Keys,No duplicate transaction_id in transactions.csv,PASS,Duplicate count = 0
+TC04,Missing Fields,No missing required keys in customers.csv,PASS,Missing required cells = 0
+TC05,Missing Fields,No missing required keys in merchants.csv,PASS,Missing required cells = 0
+TC06,Missing Fields,"No missing required fields in transactions.csv (transaction_id, customer_id, merchant_id, amount, is_fraud, transaction_date)",PASS,Total missing cells = 0
+TC07,Value Ranges,Transaction amount >= 0,PASS,Negative amount rows = 0
+TC08,Value Ranges,"Fraud flag is_fraud strictly in {0, 1}",PASS,Invalid flag rows = 0
+TC09,Value Ranges,"Customer age within [18, 120]",PASS,Out-of-range age rows = 0
+TC11,Python vs SQL Parity,Python valid transaction count equals SQL fact_transactions count,PASS,"Python=50,000, SQL=50,000"
+TC12,Python vs SQL Parity,Python total transaction volume equals SQL total volume,PASS,"Python=12,839,053.04, SQL=12,839,053.04"
+TC13,Python vs SQL Parity,Python total fraud loss equals SQL total fraud loss,PASS,"Python=967,145.68, SQL=967,145.68"
+TC14,Referential Integrity,Every transaction customer_id matches a row in customers.csv,PASS,Unmatched customer_id rows = 0
+TC15,Referential Integrity,Every transaction merchant_id matches a row in merchants.csv,PASS,Unmatched merchant_id rows = 0
+TC16,Referential Integrity,SQLite PRAGMA foreign_key_check reports zero violations across star schema,PASS,SQLite FK violations = 0
