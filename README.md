@@ -1,3 +1,114 @@
+Credit Card Fraud Detection & Risk Analytics
+
+Problem
+
+Raw credit card transaction, customer, and merchant datasets (customers.csv, merchants.csv, and transactions.csv) contain data quality anomalies—including exact duplicate records, leading/trailing whitespace, missing numeric and categorical values, negative sign errors in amounts/ages/limits, malformed timestamps, inconsistent boolean fraud labels, and orphan foreign key references—that prevent reliable analytical reporting and fraud risk monitoring. This project builds an end-to-end data cleaning, star-schema warehousing, automated testing, KPI reporting, and interactive dashboard pipeline without silently dropping records.
+
+Key Results
+
+Non-Destructive Data Cleaning & Audit Trail: Standardized all three raw datasets into data_clean/ and logged every remediation rule and affected row count in data_clean/data_quality_log.csv, preserving orphan references via boolean flags (is_valid_customer_ref, is_valid_merchant_ref) instead of dropping rows.
+
+Relational Star Schema & SQL Analytics: Modeled fact_transactions surrounded by dim_customer, dim_merchant, and dim_date in SQLite (fraud_warehouse.db), executing 7 analytical queries (queries.sql) covering category fraud rates, age-tier risk, month-over-month LAG() fraud loss deltas, customer spending velocity spikes, weekend vs. weekday fraud patterns, high-risk merchants, and credit-limit utilization bands.
+
+Automated KPI & Visual Reporting: Generated reports.json (summarizing total transactions, fraud rate %, total volume, total fraud loss, fraud vs. legitimate average ticket amounts, and problem-area breakdowns) alongside four high-resolution charts (1_monthly_trend.png, 2_by_region.png, 3_by_category.png, 4_by_problem_area.png).
+
+Interactive Dashboard & Pipeline Verification: Built a filter-reactive Streamlit dashboard (streamlit_app.py) and an automated 16-test validation suite (test_pipeline.py) verifying primary key uniqueness, non-null required fields, valid value ranges, Python-to-SQL total reconciliation, and foreign key integrity (reports/test_results.csv).
+
+Folder Structure Tree
+
+credit-card-Fraud-Synthetic/
+├── README.md
+├── clean_data.py
+├── schema.sql
+├── queries.sql
+├── run_pipeline.py
+├── generate_reports.py
+├── fraud_analysis_report.ipynb
+├── streamlit_app.py
+├── test_pipeline.py
+├── fraud_warehouse.db
+├── reports.json
+├── data/
+│   └── raw/
+│       ├── README.txt
+│       ├── customers.csv
+│       ├── merchants.csv
+│       └── transactions.csv
+├── data_clean/
+│   ├── customers.csv
+│   ├── merchants.csv
+│   ├── transactions.csv
+│   └── data_quality_log.csv
+├── query_results/
+│   ├── q1_fraud_by_category.csv
+│   ├── q2_customer_age_tier_fraud.csv
+│   ├── q3_monthly_fraud_mom_lag.csv
+│   ├── q4_customer_tx_velocity_lag.csv
+│   ├── q5_weekend_vs_weekday_fraud.csv
+│   ├── q6_high_risk_merchants_by_city.csv
+│   └── q7_credit_limit_utilization_risk.csv
+├── charts/
+│   ├── 1_monthly_trend.png
+│   ├── 2_by_region.png
+│   ├── 3_by_category.png
+│   └── 4_by_problem_area.png
+└── reports/
+    └── test_results.csv
+
+
+How to Run in 5 Steps
+
+Install Required Python Packages:
+
+pip install pandas numpy matplotlib streamlit
+
+
+Clean Raw Datasets & Generate Quality Log:
+
+python clean_data.py
+
+
+Build the SQLite Star Schema & Execute SQL Business Queries:
+
+python run_pipeline.py
+
+
+Generate JSON KPIs, PNG Charts & Run Pipeline Validation Tests:
+
+python generate_reports.py
+python test_pipeline.py
+
+
+Launch the Interactive Streamlit Dashboard:
+
+python -m streamlit run streamlit_app.py
+
+
+Data Source
+
+Dataset: Synthetic Credit Card Fraud Dataset (credit_card_fraud_synthetic_dataset.zip / data/raw/), comprising customers.csv, merchants.csv, and transactions.csv.
+
+Assumptions
+
+No Silent Row Drops: Only exact full-row duplicates are removed; records with missing attributes, malformed timestamps, or orphan foreign keys are imputed (median for numeric fields, 'Unknown' for categorical fields, ffill/bfill for timestamps) or flagged (is_valid_customer_ref, is_valid_merchant_ref).
+
+Sign Correction: Negative values in inherently non-negative fields (amount, age, credit_limit) represent data entry sign errors and are corrected using absolute values.
+
+Geographic & Problem Area Mapping: Geographic region is derived from customer state (falling back to city or country if unavailable). Operational problem_area segments classify transactions by referential integrity flags (Orphan Customer ID, Orphan Merchant ID), merchant risk_level, and high-value outliers (>95th percentile of transaction amount).
+
+SQLite vs. Oracle Compatibility: The warehouse DDL and queries are implemented for SQLite (fraud_warehouse.db) with documented adjustments required for Oracle Database (such as VARCHAR2/NUMBER/TIMESTAMP types, removing ON UPDATE CASCADE, repeating CASE expressions in GROUP BY, FETCH FIRST N ROWS ONLY, and NULLS LAST).
+
+AI Usage
+
+Tool Used: Google Gemini (Gemini 3 Flash).
+
+How It Was Used: Assisted in structuring the modular Python ETL pipeline (clean_data.py, run_pipeline.py, generate_reports.py), designing the SQLite star schema (schema.sql) and analytical SQL queries (queries.sql), converting the workflow into a documented Jupyter Notebook (fraud_analysis_report.ipynb), building the Streamlit dashboard (streamlit_app.py), creating the automated verification suite (test_pipeline.py), and drafting documentation (README.md). All generated code and outputs are verified locally via test_pipeline.py.
+
+Demo Link
+
+Local Streamlit App URL: http://localhost:8501 (available after running python -m streamlit run streamlit_app.py)
+
+
 # Software Requirements Specification (SRS)
 
 ## Project: Credit Card Transaction and Fraud Pattern Analysis
