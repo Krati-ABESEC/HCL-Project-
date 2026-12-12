@@ -1,0 +1,15 @@
+Issue,Rule Applied,Rows Affected
+customers: Exact duplicate rows,Retain first occurrence and remove exact duplicate rows,0
+customers: Leading/trailing whitespace or empty strings,Strip whitespace and convert blank strings to NaN,0
+merchants: Exact duplicate rows,Retain first occurrence and remove exact duplicate rows,0
+merchants: Leading/trailing whitespace or empty strings,Strip whitespace and convert blank strings to NaN,20
+transactions: Exact duplicate rows,Retain first occurrence and remove exact duplicate rows,500
+transactions: Leading/trailing whitespace or empty strings,Strip whitespace and convert blank strings to NaN,500
+transactions: Negative values in amount,Convert negative amount values to positive using absolute value,40
+transactions: Missing values in amount,Impute missing amount values with column median (149.39),998
+transactions: Invalid or missing values in is_fraud,Normalize boolean/string flags to binary 0/1 and default missing to 0,30
+transactions: Invalid or missing values in fraud_type,Normalize boolean/string flags to binary 0/1 and default missing to 0,50000
+transactions: Orphan customer_id references,Flag rows with unknown customer_id via 'is_valid_customer_ref' without dropping rows,0
+transactions: Orphan merchant_id references,Flag rows with unknown merchant_id via 'is_valid_merchant_ref' without dropping rows,0
+transactions: Missing values in location,Impute missing location values with 'Unknown',1000
+transactions: Missing values in device_type,Impute missing device_type values with 'Unknown',1000

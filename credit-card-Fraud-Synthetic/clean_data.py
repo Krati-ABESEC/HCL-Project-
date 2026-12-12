@@ -1,19 +1,12 @@
 import os
-import zipfile
 import pandas as pd
 import numpy as np
 
-# Configuration
-ZIP_PATH = "credit_card_fraud_synthetic_dataset.zip"
-RAW_DIR = "credit_card_fraud_synthetic/data/raw"
+# Configuration (matches your current folder: credit-card-Fraud-Synthetic)
+RAW_DIR = "data/raw"
 CLEAN_DIR = "data_clean"
 
 os.makedirs(CLEAN_DIR, exist_ok=True)
-
-# Extract zip archive if raw directory does not exist
-if not os.path.exists(RAW_DIR) and os.path.exists(ZIP_PATH):
-    with zipfile.ZipFile(ZIP_PATH, "r") as zf:
-        zf.extractall(".")
 
 # Load raw datasets
 customers = pd.read_csv(os.path.join(RAW_DIR, "customers.csv"))

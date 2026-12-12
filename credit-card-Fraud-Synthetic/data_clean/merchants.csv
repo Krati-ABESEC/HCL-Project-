@@ -1,0 +1,151 @@
+merchant_id,merchant_name,category,city,state
+MER0001,Merchant_1,Entertainment,Hyderabad,Telangana
+MER0002,Merchant_2,Entertainment,Jaipur,Rajasthan
+MER0003,Merchant_3,Fuel,Delhi,Delhi
+MER0004,Merchant_4,Travel,Noida,Uttar Pradesh
+MER0005,Merchant_5,Entertainment,Pune,Maharashtra
+MER0006,Merchant_6,Groceries,Pune,Maharashtra
+MER0007,Merchant_7,Entertainment,Mumbai,Maharashtra
+MER0008,Merchant_8,Shopping,Pune,Maharashtra
+MER0009,Merchant_9,Food,Delhi,Delhi
+MER0010,Merchant_10,Groceries,Kolkata,West Bengal
+MER0011,Merchant_11,Fuel,Jaipur,Rajasthan
+MER0012,Merchant_12,fuel,Chennai,Tamil Nadu
+MER0013,Merchant_13,Food,Kolkata,West Bengal
+MER0014,Merchant_14,Fuel,Kolkata,West Bengal
+MER0015,Merchant_15,Entertainment,Mumbai,Maharashtra
+MER0016,Merchant_16,fuel,Delhi,Delhi
+MER0017,Merchant_17,groceries,Bangalore,Karnataka
+MER0018,Merchant_18,Travel,Delhi,Delhi
+MER0019,Merchant_19,Groceries,Pune,Maharashtra
+MER0020,Merchant_20,Healthcare,Pune,Maharashtra
+MER0021,Merchant_21,healthcare,Pune,Maharashtra
+MER0022,Merchant_22,Fuel,Delhi,Delhi
+MER0023,Merchant_23,Travel,Noida,Uttar Pradesh
+MER0024,Merchant_24,Healthcare,Noida,Uttar Pradesh
+MER0025,Merchant_25,Travel,Pune,Maharashtra
+MER0026,Merchant_26,Food,Delhi,Delhi
+MER0027,Merchant_27,Shopping,Hyderabad,Telangana
+MER0028,Merchant_28,Travel,Jaipur,Rajasthan
+MER0029,Merchant_29,Groceries,Jaipur,Rajasthan
+MER0030,Merchant_30,Food,Bangalore,Karnataka
+MER0031,Merchant_31,Entertainment,Kolkata,West Bengal
+MER0032,Merchant_32,Entertainment,Noida,Uttar Pradesh
+MER0033,Merchant_33,healthcare,Pune,Maharashtra
+MER0034,Merchant_34,Electronics,Hyderabad,Telangana
+MER0035,Merchant_35,Electronics,Pune,Maharashtra
+MER0036,Merchant_36,Fuel,Delhi,Delhi
+MER0037,Merchant_37,Entertainment,Pune,Maharashtra
+MER0038,Merchant_38,fuel,Delhi,Delhi
+MER0039,Merchant_39,Groceries,Delhi,Delhi
+MER0040,Merchant_40,Healthcare,Pune,Maharashtra
+MER0041,Merchant_41,Shopping,Pune,Maharashtra
+MER0042,Merchant_42,Food,Noida,Uttar Pradesh
+MER0043,Merchant_43,Electronics,Pune,Maharashtra
+MER0044,Merchant_44,Entertainment,Noida,Uttar Pradesh
+MER0045,Merchant_45,Food,Kolkata,West Bengal
+MER0046,Merchant_46,Food,Hyderabad,Telangana
+MER0047,Merchant_47,shopping,Noida,Uttar Pradesh
+MER0048,Merchant_48,travel,Chennai,Tamil Nadu
+MER0049,Merchant_49,Fuel,Pune,Maharashtra
+MER0050,Merchant_50,Shopping,Mumbai,Maharashtra
+MER0051,Merchant_51,Fuel,Bangalore,Karnataka
+MER0052,Merchant_52,Food,Pune,Maharashtra
+MER0053,Merchant_53,fuel,Bangalore,Karnataka
+MER0054,Merchant_54,Food,Pune,Maharashtra
+MER0055,Merchant_55,Fuel,Delhi,Delhi
+MER0056,Merchant_56,Electronics,Bangalore,Karnataka
+MER0057,Merchant_57,fuel,Lucknow,Uttar Pradesh
+MER0058,Merchant_58,shopping,Lucknow,Uttar Pradesh
+MER0059,Merchant_59,Fuel,Noida,Uttar Pradesh
+MER0060,Merchant_60,food,Kolkata,West Bengal
+MER0061,Merchant_61,Food,Kolkata,West Bengal
+MER0062,Merchant_62,shopping,Delhi,Delhi
+MER0063,Merchant_63,Groceries,Lucknow,Uttar Pradesh
+MER0064,Merchant_64,Healthcare,Bangalore,Karnataka
+MER0065,Merchant_65,Groceries,Bangalore,Karnataka
+MER0066,Merchant_66,Electronics,Bangalore,Karnataka
+MER0067,Merchant_67,Travel,Chennai,Tamil Nadu
+MER0068,Merchant_68,Food,Mumbai,Maharashtra
+MER0069,Merchant_69,Entertainment,Pune,Maharashtra
+MER0070,Merchant_70,travel,Mumbai,Maharashtra
+MER0071,Merchant_71,Groceries,Pune,Maharashtra
+MER0072,Merchant_72,Groceries,Lucknow,Uttar Pradesh
+MER0073,Merchant_73,Electronics,Mumbai,Maharashtra
+MER0074,Merchant_74,Electronics,Mumbai,Maharashtra
+MER0075,Merchant_75,Healthcare,Kolkata,West Bengal
+MER0076,Merchant_76,Healthcare,Jaipur,Rajasthan
+MER0077,Merchant_77,Shopping,Bangalore,Karnataka
+MER0078,Merchant_78,Electronics,Kolkata,West Bengal
+MER0079,Merchant_79,Fuel,Bangalore,Karnataka
+MER0080,Merchant_80,Fuel,Noida,Uttar Pradesh
+MER0081,Merchant_81,Electronics,Mumbai,Maharashtra
+MER0082,Merchant_82,Groceries,Lucknow,Uttar Pradesh
+MER0083,Merchant_83,Electronics,Delhi,Delhi
+MER0084,Merchant_84,Entertainment,Mumbai,Maharashtra
+MER0085,Merchant_85,Entertainment,Chennai,Tamil Nadu
+MER0086,Merchant_86,Healthcare,Delhi,Delhi
+MER0087,Merchant_87,Groceries,Chennai,Tamil Nadu
+MER0088,Merchant_88,Travel,Bangalore,Karnataka
+MER0089,Merchant_89,Food,Delhi,Delhi
+MER0090,Merchant_90,Healthcare,Noida,Uttar Pradesh
+MER0091,Merchant_91,Fuel,Noida,Uttar Pradesh
+MER0092,Merchant_92,Entertainment,Noida,Uttar Pradesh
+MER0093,Merchant_93,Healthcare,Mumbai,Maharashtra
+MER0094,Merchant_94,Shopping,Hyderabad,Telangana
+MER0095,Merchant_95,Food,Hyderabad,Telangana
+MER0096,Merchant_96,Groceries,Hyderabad,Telangana
+MER0097,Merchant_97,Electronics,Chennai,Tamil Nadu
+MER0098,Merchant_98,Fuel,Pune,Maharashtra
+MER0099,Merchant_99,Travel,Chennai,Tamil Nadu
+MER0100,Merchant_100,Food,Bangalore,Karnataka
+MER0101,Merchant_101,Groceries,Noida,Uttar Pradesh
+MER0102,Merchant_102,Groceries,Noida,Uttar Pradesh
+MER0103,Merchant_103,Groceries,Hyderabad,Telangana
+MER0104,Merchant_104,food,Bangalore,Karnataka
+MER0105,Merchant_105,Fuel,Pune,Maharashtra
+MER0106,Merchant_106,Entertainment,Hyderabad,Telangana
+MER0107,Merchant_107,Fuel,Noida,Uttar Pradesh
+MER0108,Merchant_108,Fuel,Chennai,Tamil Nadu
+MER0109,Merchant_109,Entertainment,Delhi,Delhi
+MER0110,Merchant_110,Food,Mumbai,Maharashtra
+MER0111,Merchant_111,Groceries,Delhi,Delhi
+MER0112,Merchant_112,Entertainment,Hyderabad,Telangana
+MER0113,Merchant_113,Entertainment,Hyderabad,Telangana
+MER0114,Merchant_114,Healthcare,Kolkata,West Bengal
+MER0115,Merchant_115,Groceries,Kolkata,West Bengal
+MER0116,Merchant_116,Travel,Mumbai,Maharashtra
+MER0117,Merchant_117,Groceries,Noida,Uttar Pradesh
+MER0118,Merchant_118,Entertainment,Pune,Maharashtra
+MER0119,Merchant_119,Shopping,Hyderabad,Telangana
+MER0120,Merchant_120,Food,Chennai,Tamil Nadu
+MER0121,Merchant_121,Entertainment,Chennai,Tamil Nadu
+MER0122,Merchant_122,Healthcare,Mumbai,Maharashtra
+MER0123,Merchant_123,Electronics,Kolkata,West Bengal
+MER0124,Merchant_124,travel,Delhi,Delhi
+MER0125,Merchant_125,Entertainment,Delhi,Delhi
+MER0126,Merchant_126,Travel,Bangalore,Karnataka
+MER0127,Merchant_127,Food,Mumbai,Maharashtra
+MER0128,Merchant_128,Healthcare,Delhi,Delhi
+MER0129,Merchant_129,fuel,Hyderabad,Telangana
+MER0130,Merchant_130,Travel,Hyderabad,Telangana
+MER0131,Merchant_131,Electronics,Mumbai,Maharashtra
+MER0132,Merchant_132,Entertainment,Kolkata,West Bengal
+MER0133,Merchant_133,Food,Kolkata,West Bengal
+MER0134,Merchant_134,Healthcare,Jaipur,Rajasthan
+MER0135,Merchant_135,travel,Pune,Maharashtra
+MER0136,Merchant_136,Fuel,Noida,Uttar Pradesh
+MER0137,Merchant_137,entertainment,Hyderabad,Telangana
+MER0138,Merchant_138,Shopping,Chennai,Tamil Nadu
+MER0139,Merchant_139,fuel,Delhi,Delhi
+MER0140,Merchant_140,Fuel,Jaipur,Rajasthan
+MER0141,Merchant_141,Electronics,Delhi,Delhi
+MER0142,Merchant_142,Healthcare,Lucknow,Uttar Pradesh
+MER0143,Merchant_143,Travel,Jaipur,Rajasthan
+MER0144,Merchant_144,Food,Bangalore,Karnataka
+MER0145,Merchant_145,Food,Lucknow,Uttar Pradesh
+MER0146,Merchant_146,Fuel,Hyderabad,Telangana
+MER0147,Merchant_147,Food,Hyderabad,Telangana
+MER0148,Merchant_148,Healthcare,Pune,Maharashtra
+MER0149,Merchant_149,Food,Bangalore,Karnataka
+MER0150,Merchant_150,Electronics,Jaipur,Rajasthan
