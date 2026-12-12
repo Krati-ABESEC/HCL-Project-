@@ -1,0 +1,36 @@
+{
+    "summary_kpis": {
+        "total_transactions": 50000,
+        "fraudulent_transactions": 1220,
+        "legitimate_transactions": 48780,
+        "fraud_rate_pct": 2.44,
+        "total_transaction_volume": 12839053.04,
+        "total_fraud_loss": 967145.68,
+        "fraud_loss_share_pct": 7.53,
+        "avg_transaction_amount": 256.78,
+        "avg_fraud_transaction_amount": 792.74,
+        "avg_legit_transaction_amount": 243.38,
+        "unique_customers": 2000,
+        "unique_merchants": 150
+    },
+    "top_risk_highlights": {
+        "highest_loss_region": "Uttar Pradesh",
+        "highest_loss_region_amount": 211875.19,
+        "highest_loss_category": "Food",
+        "highest_loss_category_amount": 177147.94
+    },
+    "problem_area_breakdown": [
+        {
+            "problem_area": "High-Value Outlier (>95th Pct)",
+            "transactions": 2500,
+            "fraud_cases": 350,
+            "fraud_loss": 660104.89
+        },
+        {
+            "problem_area": "Standard / Verified",
+            "transactions": 47500,
+            "fraud_cases": 870,
+            "fraud_loss": 307040.79
+        }
+    ]
+}
