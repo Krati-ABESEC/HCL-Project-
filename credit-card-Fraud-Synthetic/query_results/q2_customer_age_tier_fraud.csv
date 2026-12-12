@@ -1,0 +1,5 @@
+age_group,tx_count,fraud_count,avg_tx_amount,fraud_rate_pct
+18-24 (Young Adult),6236,169,264.63,2.71
+41-60 (Mid Career),19181,468,255.83,2.44
+25-40 (Early Career),15892,388,255.16,2.44
+60+ (Senior),8691,195,256.22,2.24

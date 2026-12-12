@@ -1,0 +1,16 @@
+category,total_transactions,fraud_transactions,fraud_rate_pct,total_fraud_loss
+Food,7407,190,2.57,177147.94
+Entertainment,6977,183,2.62,143877.17
+Fuel,6338,166,2.62,126351.91
+Healthcare,4957,109,2.2,93848.79
+Electronics,5007,118,2.36,93430.38
+Groceries,5892,145,2.46,87545.15
+Travel,4069,81,1.99,74200.76
+Shopping,2600,68,2.62,55663.6
+fuel,2343,53,2.26,47442.19
+shopping,1000,27,2.7,18666.77
+groceries,351,13,3.7,13756.97
+travel,1377,23,1.67,12118.55
+healthcare,654,23,3.52,11240.85
+food,697,15,2.15,7099.83
+entertainment,331,6,1.81,4754.81
