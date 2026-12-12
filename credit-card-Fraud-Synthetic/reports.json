@@ -24,13 +24,15 @@
             "problem_area": "High-Value Outlier (>95th Pct)",
             "transactions": 2500,
             "fraud_cases": 350,
-            "fraud_loss": 660104.89
+            "fraud_loss": 660104.89,
+            "fraud_rate_pct": 14.0
         },
         {
             "problem_area": "Standard / Verified",
             "transactions": 47500,
             "fraud_cases": 870,
-            "fraud_loss": 307040.79
+            "fraud_loss": 307040.79,
+            "fraud_rate_pct": 1.83
         }
     ]
 }
