@@ -13,7 +13,8 @@ st.set_page_config(
     layout="wide"
 )
 
-CLEAN_DIR = "data_clean"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+CLEAN_DIR = os.path.join(BASE_DIR, "data_clean")
 
 # ---------------------------------------------------------
 # Data Loading & Merging
